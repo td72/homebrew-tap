@@ -1,6 +1,6 @@
 cask "viw" do
-  version "0.5.0"
-  sha256 "ebe092c7784f2143f6039255a49e036575346aabc1d323ff0be91489dc951067"
+  version "0.6.0"
+  sha256 "20e194b8cc2e5c335249cb8253fd5e494ab7b7b48426e74db4f6830490651929"
 
   url "https://github.com/td72/viw/releases/download/v#{version}/viw-#{version}-macos.zip"
   name "viw"
